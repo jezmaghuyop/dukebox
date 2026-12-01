@@ -47,10 +47,10 @@ xattr -cr "/Applications/DukeBox.app"
 1. **Song.** Drop an MP4, M4V, MOV or MP3 onto the window, or paste a YouTube link. Click **Remove the vocals**.
 2. **Lyrics.** Paste the lyrics, one sung line per line. They must be the words of this recording.
 3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did.
-4. **Edit.** Fix what is off on the timeline: drag a line, drag its edge, or drag a single word. Set who sings each line, add countdowns, and choose the font and colours.
+4. **Edit.** Fix what is off on the timeline: drag a line, drag its edge, or drag a single word. Set who sings each line, add countdowns, and choose the font and colours. For the background, keep the song's own video or pick a picture of your own.
 5. **Export.** Save an MP4 with the lyrics burned in.
 
-Your edits are saved as you go. Open the same song again and they come back.
+Your edits are saved as you go. Open the same song again and they come back. **Save project…** in the editor writes them to a file you can move to another computer or send to someone. The file holds the lyrics, timing and look, not the song, so they need the song file too.
 
 ## Good to know
 
