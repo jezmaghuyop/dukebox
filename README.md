@@ -48,6 +48,10 @@ xattr -cr "/Applications/DukeBox.app"
 2. **Lyrics.** Paste the lyrics, one sung line per line. They must be the words of this recording.
 3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did.
 4. **Edit.** Fix what is off on the timeline: drag a line, drag its edge, or drag a single word. Set who sings each line, add countdowns, and choose the font and colours. For the background, keep the song's own video or pick a picture of your own.
+   - **Title screen.** The song's name and artist show at the start. DukeBox guesses them from the file name. Change them in the **Style** tab.
+   - **Two singers at once.** Select a line and move it to **Row 2** or **Row 3**. Lines in different rows show at the same time, so each singer sees their own words.
+   - **Lyrics you left out.** **Add lyrics…** takes more lines at any time. Place them yourself, or let DukeBox try to time them.
+   - **Pictures and videos.** **Add picture or video…** puts one on the timeline at the playhead. It fills the screen behind the lyrics. Where two overlap, the one in the layer further to the front shows.
 5. **Export.** Save an MP4 with the lyrics burned in.
 
 Your edits are saved as you go. Open the same song again and they come back. **Save project…** in the editor writes them to a file you can move to another computer or send to someone. The file holds the lyrics, timing and look, not the song, so they need the song file too.
@@ -59,6 +63,7 @@ Your edits are saved as you go. Open the same song again and they come back. **S
 - **Speed.** On an Apple M3 Pro, removing the vocals takes about 2½ minutes per song, timing the lyrics about 10 seconds, and exporting about 15 seconds. Windows PCs work on the processor, which is slower.
 - **Lyrics must match the recording.** A live version or a cover with different words will not line up, and DukeBox will tell you so.
 - **Languages.** Timing works for lyrics written in Latin letters. It was tested on English and Tagalog. Lines in other scripts are kept, and you place them by hand.
+- **Clips.** A video you add plays without its own sound. The project file carries the pictures you added, but not the videos: add those again on another computer.
 - **Vocals.** The guide vocal slider brings the singer back quietly. Lead and backing vocals are one track, so they go up and down together.
 - **YouTube links.** The first time, DukeBox fetches a small downloader. Videos longer than 20 minutes are not downloaded. Use songs you have the right to use.
 
