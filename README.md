@@ -49,9 +49,11 @@ xattr -cr "/Applications/DukeBox.app"
 3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did.
 4. **Edit.** Fix what is off on the timeline: drag a line, drag its edge, or drag a single word. Set who sings each line, add countdowns, and choose the font and colours. For the background, keep the song's own video or pick a picture of your own.
    - **Title screen.** The song's name and artist show at the start. DukeBox guesses them from the file name. Change them in the **Style** tab.
-   - **Two singers at once.** Select a line and move it to **Row 2** or **Row 3**. Lines in different rows show at the same time, so each singer sees their own words.
-   - **Lyrics you left out.** **Add lyrics…** takes more lines at any time. Place them yourself, or let DukeBox try to time them.
-   - **Pictures and videos.** **Add picture or video…** puts one on the timeline at the playhead. It fills the screen behind the lyrics. Where two overlap, the one in the layer further to the front shows.
+   - **Tracks.** The timeline works like a video editor's. Lyrics, pictures and videos, and the song's own video and audio each have tracks, named at the left. Click a track to select it. Drag a line or a clip up or down to move it to another track.
+   - **Two singers at once.** Lines on different lyric tracks show at the same time, so each singer sees their own words. **+ Lyrics track** adds one.
+   - **Lyrics you left out.** **Add lyrics…** puts more lines on the selected track at the playhead. Drag them into place, or let DukeBox try to time them.
+   - **Pictures and videos.** **Add picture or video…** puts one on the selected media track at the playhead. It fills the screen behind the lyrics. Where two overlap, the one on the higher track shows.
+   - **Length of the video.** Drag the song's **Audio** or **Video** clip to start it later, and drag an edge to cut its start or end. The video ends where the last clip ends, so a picture after the song makes it longer.
 5. **Export.** Save an MP4 with the lyrics burned in.
 
 Your edits are saved as you go. Open the same song again and they come back. **Save project…** in the editor writes them to a file you can move to another computer or send to someone. The file holds the lyrics, timing and look, not the song, so they need the song file too.
