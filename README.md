@@ -9,7 +9,7 @@ A free desktop app for Mac and Windows that turns a song into a karaoke video. G
 Everything runs on your own computer. Your files are never uploaded anywhere.
 
 <p align="center">
-  <img src="screenshots/editor.png" width="760" alt="DukeBox's editor: a karaoke preview above a timeline of lyric lines and a vocal waveform">
+  <img src="screenshots/editor.png" width="760" alt="DukeBox's editor: a karaoke preview above a timeline with a track of lyrics and a countdown, a track with the song's video, and the audio">
 </p>
 <p align="center">
   <img src="screenshots/karaoke.png" width="520" alt="A frame of an exported karaoke video, with the sung part of the line in colour">
