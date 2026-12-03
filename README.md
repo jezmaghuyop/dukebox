@@ -47,13 +47,15 @@ xattr -cr "/Applications/DukeBox.app"
 1. **Song.** Drop an MP4, M4V, MOV or MP3 onto the window, or paste a YouTube link. Click **Remove the vocals**.
 2. **Lyrics.** Paste the lyrics, one sung line per line. They must be the words of this recording.
 3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did.
-4. **Edit.** Fix what is off on the timeline: drag a line, drag its edge, or drag a single word. Set who sings each line, add countdowns, and choose the font and colours. For the background, keep the song's own video or pick a picture of your own.
-   - **Title screen.** The song's name and artist show at the start. DukeBox guesses them from the file name. Change them in the **Style** tab.
-   - **Tracks.** The timeline works like a video editor's. Lyrics, pictures and videos, and the song's own video and audio each have tracks, named at the left. Click a track to select it. Drag a line or a clip up or down to move it to another track.
-   - **Two singers at once.** Lines on different lyric tracks show at the same time, so each singer sees their own words. **+ Lyrics track** adds one.
-   - **Lyrics you left out.** **Add lyrics…** puts more lines on the selected track at the playhead. Drag them into place, or let DukeBox try to time them.
-   - **Pictures and videos.** **Add picture or video…** puts one on the selected media track at the playhead. It fills the screen behind the lyrics. Where two overlap, the one on the higher track shows.
-   - **Length of the video.** Drag the song's **Audio** or **Video** clip to start it later, and drag an edge to cut its start or end. The video ends where the last clip ends, so a picture after the song makes it longer.
+4. **Edit.** The timeline works like a video editor's. Fix what is off: drag a text, drag its edge, or drag a single word. Choose the font and colours in the **Style** tab.
+   - **Tracks.** Every track can hold texts, countdowns, pictures and videos. The song's own video sits on a track too, and its sound has the **Audio** track. A track higher up is in front. Right-click a track to move it up or down, or to add to it.
+   - **Text.** **Add a Text** puts any words on the selected track: a lyric line you left out, a second singer's line, a title, a note. Each text has its own colour, and can light up word by word or show plainly.
+   - **Two singers at once.** Texts on different tracks show at the same time, so each singer sees their own words.
+   - **Countdowns.** DukeBox places a countdown before the song starts and after long breaks. Each is an item you can move, stretch or remove, and you can add more from a track's right-click menu.
+   - **Pictures and videos.** **Add picture or video…** puts one on a track. It fills the screen behind the texts and covers what is on the tracks under it.
+   - **Link.** Select several items (Shift-click), right-click and choose **Link**. Linked items move together. The song's video and audio start linked.
+   - **Length of the video.** Drag the song's audio or video to start it later, and drag an edge to cut its start or end. The video ends where the last clip ends.
+   - **Title screen.** The song's name and artist show at the start. Change them in the **Style** tab.
 5. **Export.** Save an MP4 with the lyrics burned in.
 
 Your edits are saved as you go. Open the same song again and they come back. **Save project…** in the editor writes them to a file you can move to another computer or send to someone. The file holds the lyrics, timing and look, not the song, so they need the song file too.
