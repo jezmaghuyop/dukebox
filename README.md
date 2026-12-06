@@ -44,12 +44,14 @@ xattr -cr "/Applications/DukeBox.app"
 
 ## How to use it
 
-1. **Song.** Drop an MP4, M4V, MOV or MP3 onto the window, or paste a YouTube link. Click **Remove the vocals**.
+1. **Song.** Drop an MP4, M4V, MOV or MP3 onto the window, or paste a YouTube link. Click **Remove the vocals**. To use the song as it is, click **Keep the vocals** instead.
 2. **Lyrics.** Paste the lyrics, one sung line per line. They must be the words of this recording.
-3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did.
+3. **Sync.** DukeBox times every word to the singing. Play the song and watch the words to see how it did. To place the words yourself, click **Skip syncing** on the Lyrics step. Your lines then wait beside the timeline, and **Place at playhead** puts each one where the song is.
 4. **Edit.** The timeline works like a video editor's. Fix what is off: drag a text, drag its edge, or drag a single word. Choose the font and colours in the **Style** tab.
    - **Tracks.** Every track can hold texts, countdowns, pictures and videos. The song's own video sits on a track too, and its sound has the **Audio** track. A track higher up is in front. Right-click a track to move it up or down, or to add to it.
    - **Text.** **Add a Text** puts any words on the selected track: a lyric line you left out, a second singer's line, a title, a note. Each text has its own colour, and can light up word by word or show plainly.
+   - **A whole track at once.** Right-click a track and choose **Select all on this track**, or press Command+A (Control+A on Windows). Then change the colour of everything on it in one go.
+   - **Reading ahead.** A sung lyric comes on screen two seconds before its first word, so the singer can read ahead. A text you add shows exactly where its block is. Each text has a switch for this.
    - **Two singers at once.** Texts on different tracks show at the same time, so each singer sees their own words.
    - **Countdowns.** DukeBox places a countdown before the song starts and after long breaks. Each is an item you can move, stretch or remove, and you can add more from a track's right-click menu.
    - **Pictures and videos.** **Add picture or video…** puts one on a track. It fills the screen behind the texts and covers what is on the tracks under it.
@@ -68,7 +70,7 @@ Your edits are saved as you go. Open the same song again and they come back. **S
 - **Lyrics must match the recording.** A live version or a cover with different words will not line up, and DukeBox will tell you so.
 - **Languages.** Timing works for lyrics written in Latin letters. It was tested on English and Tagalog. Lines in other scripts are kept, and you place them by hand.
 - **Clips.** A video you add plays without its own sound. The project file carries the pictures you added, but not the videos: add those again on another computer.
-- **Vocals.** The guide vocal slider brings the singer back quietly. Lead and backing vocals are one track, so they go up and down together.
+- **Vocals.** The guide vocal slider brings the singer back quietly. Lead and backing vocals are one track, so they go up and down together. If you keep the vocals, there is no slider, and DukeBox cannot time the lyrics for you: place them by hand.
 - **YouTube links.** The first time, DukeBox fetches a small downloader. Videos longer than 20 minutes are not downloaded. Use songs you have the right to use.
 
 ## Support
