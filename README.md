@@ -54,7 +54,7 @@ xattr -cr "/Applications/DukeBox.app"
    - **Reading ahead.** A sung lyric comes on screen two seconds before its first word, so the singer can read ahead. A text you add shows exactly where its block is. Each text has a switch for this.
    - **Two singers at once.** Texts on different tracks show at the same time, so each singer sees their own words.
    - **Countdowns.** DukeBox places a countdown before the song starts and after long breaks. Each is an item you can move, stretch or remove, and you can add more from a track's right-click menu.
-   - **Pictures and videos.** **Add picture or video…** puts one on a track. It fills the screen behind the texts and covers what is on the tracks under it.
+   - **Pictures and videos.** **Add picture or video…** puts one on a track, behind the texts. Select it to choose how it meets the screen: **Fit** shows all of it, **Fill** covers the screen and cuts off the edges, **Stretch** covers the screen out of shape. The background picture in the **Style** tab has the same choice.
    - **Link.** Select several items (Shift-click), right-click and choose **Link**. Linked items move together. The song's video and audio start linked.
    - **Length of the video.** Drag the song's audio or video to start it later, and drag an edge to cut its start or end. The video ends where the last clip ends.
    - **Title screen.** The song's name and artist show at the start. Change them in the **Style** tab.
